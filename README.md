@@ -1,0 +1,1 @@
+The objective of this mini project is to develop a simple Employee Management System using DBMS to store and manage employee details such as Employee ID, Name, Email, Phone Number, and Salary. The system helps perform basic database operations like inserting, updating, deleting, and retrieving employee records efficiently.
